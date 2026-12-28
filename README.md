@@ -34,7 +34,7 @@ Currently seeking an **11-month Co-operative Education internship (April 2027 �
    * Modeled an 18-table relational database schema and implemented the production database `MyTeeYaiDB` on SQL Server via DDL `CREATE TABLE` statements incorporating `PRIMARY KEY` and `IDENTITY` constraints.
    * Developed comprehensive UI workflows and a data dictionary to bridge database architecture with day-to-day staff operations.
 
-2. **OPD Paperless System — Maharat Nakhon Ratchasima Hospital (MNRH)** *(2026)*  
+2. **[OPD Paperless System — Maharat Nakhon Ratchasima Hospital (MNRH)](https://github.com/tvarepontaweesen/OPD-Paperless-System.git)** *(2026)* 
    * Conducted system analysis and designed DFD Levels 0–2, 12 Activity and Sequence Diagrams, and UML models supporting 4,000+ daily outpatient visits and 300+ concurrent workstations while integrating HomC, LIS, PACS, Kiosk, and QR PromptPay.
    * Architected a 25-table 3NF relational database covering patient records, queues, lab and X-ray orders, prescriptions, and audit logs alongside a high-fidelity UI prototype of 11+ core workflow screens and modals featuring bilingual kiosks, role-based access control, and ICD-10 allergy alerts.
    * Evaluated operational bottlenecks through Fishbone and SWOT analysis to present an end-to-end paperless solution that eliminates redundant scanning and manual drug re-entry.
