@@ -11,7 +11,7 @@ Currently seeking an **11-month Co-operative Education internship (April 2027 �
 
 ---
 
-### 🛠️ Technical Skills
+###  Technical Skills
 
 **Programming Languages**  
 `TypeScript` `JavaScript` `Node.js` `SQL` `HTML` `CSS` `C#` `Python`
@@ -27,7 +27,7 @@ Currently seeking an **11-month Co-operative Education internship (April 2027 �
 
 ---
 
-### 📂 Projects
+###  Projects
 
 1. **[Tee Yai Shabu — Database Management System](https://github.com/tvarepontaweesen/TeeYai_Project.git)** *(2025)*  
    * Visualized end-to-end restaurant business processes across 10 external entities and 18 core processes using Microsoft Visio with DFD Levels 0–2 to streamline ordering, billing, and back-of-house procurement.
@@ -46,7 +46,7 @@ Currently seeking an **11-month Co-operative Education internship (April 2027 �
 
 ---
 
-### 🎓 Education & Certification
+###  Education & Certification
 
 * **Bachelor of Science in Mathematics with Computer Science** — King Mongkut's University of Technology North Bangkok (KMUTNB) *(2024 – Present | GPAX: 3.73)*
 * **Key Coursework:** Database Management System, Database Programming, Computer Programming for Math I & II, System Analysis and Design, Data Communication and Networking, Selected Topic in Computational Intelligence and Data Science
