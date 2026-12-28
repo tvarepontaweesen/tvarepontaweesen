@@ -8,7 +8,6 @@ Currently seeking an **11-month Co-operative Education internship (April 2027 â€
 [![Email](https://img.shields.io/badge/Email-tvarepontaweesin%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:tvarepontaweesin@gmail.com)
 ![Location](https://img.shields.io/badge/Location-Huai%20Khwang%2C%20Bangkok%2C%20Thailand-2EA44F?style=flat&logo=google-maps&logoColor=white)
 ![Co-op](https://img.shields.io/badge/Co--op-Apr%202027%20--%20Feb%202028-007ACC?style=flat)
-
 ---
 
 ###  Technical Skills
@@ -24,7 +23,6 @@ Currently seeking an **11-month Co-operative Education internship (April 2027 â€
 
 **Languages**  
 `Thai` `English`
-
 ---
 
 ###  Projects
@@ -43,7 +41,7 @@ Currently seeking an **11-month Co-operative Education internship (April 2027 â€
    * Developed an interactive web game (*PigCrossARoad*) using `TypeScript`, `HTML`, and `CSS`, focusing on responsive UI rendering and smooth gameplay mechanics.
    * Structured and bundled the frontend project with `Vite` and TypeScript configuration, maintaining clean modular code and version control via GitHub.
    * Built and deployed the live application using `Google AI Studio`, enabling seamless browser-based play without local installation.
-
+   * Play the game here: **[PiggyRoad â€” Live Demo](https://piggy-road.ai.studio/)**
 ---
 
 ###  Education & Certification
