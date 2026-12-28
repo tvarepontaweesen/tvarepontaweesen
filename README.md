@@ -39,7 +39,7 @@ Currently seeking an **11-month Co-operative Education internship (April 2027 �
    * Architected a 25-table 3NF relational database covering patient records, queues, lab and X-ray orders, prescriptions, and audit logs alongside a high-fidelity UI prototype of 11+ core workflow screens and modals featuring bilingual kiosks, role-based access control, and ICD-10 allergy alerts.
    * Evaluated operational bottlenecks through Fishbone and SWOT analysis to present an end-to-end paperless solution that eliminates redundant scanning and manual drug re-entry.
 
-3. **[PiggyRoad — Browser-Based Arcade Game](https://piggy-road.ai.studio/)** *(2026)*  
+3. **[PiggyRoad — Browser-Based Arcade Game](https://github.com/tvarepontaweesen/PiggyRoad.git)** *(2026)*  
    * Developed an interactive web game (*PigCrossARoad*) using `TypeScript`, `HTML`, and `CSS`, focusing on responsive UI rendering and smooth gameplay mechanics.
    * Structured and bundled the frontend project with `Vite` and TypeScript configuration, maintaining clean modular code and version control via GitHub.
    * Built and deployed the live application using `Google AI Studio`, enabling seamless browser-based play without local installation.
@@ -49,5 +49,5 @@ Currently seeking an **11-month Co-operative Education internship (April 2027 �
 ###  Education & Certification
 
 * **Bachelor of Science in Mathematics with Computer Science** — King Mongkut's University of Technology North Bangkok (KMUTNB) *(2024 – Present | GPAX: 3.73)*
-* **Key Coursework:** Database Management System, Database Programming, Computer Programming for Math I & II, System Analysis and Design, Data Communication and Networking, Selected Topic in Computational Intelligence and Data Science
+* **Key Coursework:** Database Management System, Database Programming, Computer Programming for Math I & II, System Analysis and Design, Data Communication and Networking
 * **Certification:** UX/UI Design for Digital Technology Innovation Workshop — KMUTNB *(Sep 2026)*
